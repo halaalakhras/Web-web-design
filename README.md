@@ -1,6 +1,1 @@
-# Web-web-design
-# Web-web-design
-# Web-web-design
-# Web-web-design
-# Web-web-design
-# Web-web-design
+Portfolio project using JS, HTML, CSS 
